@@ -68,6 +68,6 @@ RedX is a Resonite public folder/item indexer and search engine.
 
 ## Stop RedX from indexing your folder
 
-Check [ignorelist.js](https://github.com/AdamK2003/redx/blob/main/data/ignorelist.js) for instructions.
+Check [ignorelist.js](https://github.com/AdamK2003/redx/blob/main/backend/data/ignorelist.js) for instructions.
 
 ![](doc/red.jpg)
